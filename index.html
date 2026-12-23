@@ -44,20 +44,20 @@
     position: absolute; left: 50%; top: 93%; transform: translate(-50%, -50%);
     background: rgba(25, 5, 7, 0.78); color: #fff7ed;
     border: 1px solid rgba(255,255,255,0.32); padding: 8px 20px; border-radius: 999px;
-    font-size: clamp(13px, 2vw, 17px); font-weight: 600; white-space: nowrap; z-index: 8;
+    font-size: clamp(10px, 2vw, 12px); font-weight: 600; white-space: nowrap; z-index: 8;
     backdrop-filter: blur(8px); pointer-events: none;
   }
 
-  @media (max-width: 640px) {
+  @media (max-width: 600px) {
     .prompt-bar {
-      top: 92%;
-      padding: 6px 14px;
-      font-size: clamp(10.5px, 3vw, 12.5px);
+      top: 82%;
+      padding: 4px 10px;
+      font-size: clamp(5px, 2vw, 7px);
     }
     .hud {
-      bottom: 12px;
-      padding: 6px 11px;
-      font-size: 11px;
+      bottom: 10px;
+      padding: 4px 9px;
+      font-size: 8px;
       gap: 7px;
     }
   }
@@ -108,7 +108,7 @@
       <button class="gift-cluster-btn" id="clusterBtn" type="button" aria-label="Chọn một hộp quà">
         <img id="giftImg" alt="Cụm hộp quà">
       </button>
-      <div class="prompt-bar">hãy chọn một hộp quà</div>
+      <div class="prompt-bar">Hãy chọn một món quà</div>
     </div>
   </div>
 
@@ -117,7 +117,7 @@
   <div id="spaceScene">
     <canvas id="c"></canvas>
     <div class="hud">
-      <span>1 ngón xoay • 2 ngón / cuộn zoom</span>
+      <span> cuộn zoom</span>
       <button id="backBtn" type="button">Quay lại bìa</button>
     </div>
   </div>
